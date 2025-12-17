@@ -39,24 +39,24 @@ if "%VIRTUAL_ENV%"=="" (
     echo   [1/4] Upgrading pip...
     pip install --upgrade pip setuptools wheel --quiet --disable-pip-version-check
 
-    REM Try to install webview
-    echo   [2/4] Installing webview...
-    pip install webview --quiet --disable-pip-version-check
+    REM Try to install pywebview
+    echo   [2/4] Installing pywebview...
+    pip install pywebview --quiet --disable-pip-version-check
 
     REM Check if successful
     if %errorlevel% neq 0 (
-        echo   [WARNING] webview installation failed, trying alternative...
+        echo   [WARNING] pywebview installation failed, trying alternative...
         echo   [3/4] Upgrading pip to latest...
         pip install --upgrade pip --quiet --disable-pip-version-check
 
         echo   [4/4] Trying precompiled version...
-        pip install --only-binary=all webview --quiet --disable-pip-version-check
+        pip install --only-binary=all pywebview --quiet --disable-pip-version-check
 
         REM Final check
         python -c "import webview" >nul 2>&1
         if %errorlevel% neq 0 (
             echo.
-            echo [ERROR] webview installation failed!
+            echo [ERROR] pywebview installation failed!
             echo.
             echo Solutions:
             echo 1. Install Microsoft C++ Build Tools
@@ -64,7 +64,7 @@ if "%VIRTUAL_ENV%"=="" (
             echo 3. Use conda: conda install -c conda-forge pywebview -y
             echo 4. Try manual installation:
             echo    pip install --upgrade pip
-            echo    pip install webview
+            echo    pip install pywebview
             echo.
             pause
             exit /b 1

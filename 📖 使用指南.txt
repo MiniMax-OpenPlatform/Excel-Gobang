@@ -15,9 +15,12 @@ Mac 用户：
   3. 完成！✅
 
 Windows 用户：
-  1. 双击 "启动Excel应用.bat"
+  1. 双击 "启动Excel应用-UTF8.bat" （推荐，避免乱码）
+     或双击 "启动Excel应用.bat" （如果无乱码）
   2. 输入 "1" → 回车
   3. 完成！✅
+
+⚠️ 如果遇到乱码，请查看 "Windows乱码解决方案.txt"
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -37,7 +40,8 @@ Windows 用户：
 
 必须文件：
   ✅ 启动Excel应用.command    - Mac 启动入口
-  ✅ 启动Excel应用.bat       - Windows 启动入口
+  ✅ 启动Excel应用-UTF8.bat   - Windows UTF-8 版本（推荐）
+  ✅ 启动Excel应用.bat       - Windows 启动入口（可能有乱码）
   ✅ Gomoku.xlsx-AppleSilicon.app  - Mac M1/M2/M3 专用
   ✅ Gomoku.xlsx-Intel.app   - Mac Intel 专用
   ✅ Gomoku.xlsx-Windows.exe - Windows 专用
